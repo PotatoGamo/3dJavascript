@@ -1,5 +1,5 @@
 # 3dJavascript
-
+```
 const verticies = [
   { a: 0, b: 1 },
   { a: 1, b: 2 },
@@ -73,3 +73,4 @@ const points = [
   { x: 1, y: 1, z: -2 },
   { x: -1, y: 1, z: -2 },
 ];
+```
