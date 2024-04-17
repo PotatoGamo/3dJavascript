@@ -51,6 +51,8 @@ const verticies = [
   { a: 14, b: 2 },
   { a: 15, b: 3 },
 ];
+```
+```
 
 const points = [
   { x: -1, y: -1.5, z: -1 },
